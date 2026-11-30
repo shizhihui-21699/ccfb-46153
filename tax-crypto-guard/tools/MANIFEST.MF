@@ -1,0 +1,6 @@
+Premain-Class: com.taxguard.agent.BootstrapAgent
+Agent-Class: com.taxguard.agent.BootstrapAgent
+Can-Redefine-Classes: false
+Can-Retransform-Classes: false
+Implementation-Title: tax-crypto-guard
+Implementation-Version: 1.0.0
